@@ -232,7 +232,15 @@ export default function BotanicalStudio() {
           ))}
         </nav>
         <p className="botanical__credit">
-          Desarrollado por <span className="botanical__brand">Softvana S.A. de C.V.</span>
+          Desarrollado por{' '}
+          <a
+            className="botanical__brand"
+            href="https://official-softvana.vercel.app/#inicio"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Softvana S.A. de C.V.
+          </a>
         </p>
       </footer>
     </div>

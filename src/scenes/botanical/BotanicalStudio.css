@@ -108,7 +108,21 @@
   white-space: nowrap;
   pointer-events: none;
 }
+/* Enlace al sitio de Softvana: el texto de alrededor ignora el puntero, el enlace no */
 .botanical__brand {
   color: #ff9f43;
   font-weight: 600;
+  text-decoration: none;
+  pointer-events: auto;
+  border-radius: 4px;
+  transition: color 0.2s ease;
+}
+.botanical__brand:hover {
+  color: #ffb870;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.botanical__brand:focus-visible {
+  outline: 2px solid #ff9f43;
+  outline-offset: 2px;
 }
