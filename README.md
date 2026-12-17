@@ -28,7 +28,7 @@ Un jardín digital: cada flor se **genera con código** (no hay modelos 3D ni im
 miles de puntos sobre las superficies de pétalos, tallos y hojas, y la tarjeta gráfica los mueve en tiempo real
 para simular el viento.
 
-Es una versión en **React + Vite** de [cloneyou/ulip-point-lines](https://github.com/cloneyou/ulip-point-lines).
+
 
 ## 🌷 Escenas
 
