@@ -213,22 +213,28 @@ export default function BotanicalStudio() {
       </div>
       <canvas ref={canvasRef} className="scene-canvas" />
       {loading && <div className="scene-loading botanical__loading">Cultivando flor…</div>}
-      <nav className="botanical__ui" aria-label="Selector de flores">
-        {FLOWERS.map((f) => (
-          <button
-            key={f.key}
-            ref={(el) => {
-              pillRefs.current[f.key] = el;
-            }}
-            type="button"
-            className={`botanical__pill${active === f.key ? ' is-active' : ''}`}
-            aria-pressed={active === f.key}
-            onClick={() => transitionTo(f.key)}
-          >
-            {f.name}
-          </button>
-        ))}
-      </nav>
+      {/* Pie fijo: selector de flores y, debajo, el crédito */}
+      <footer className="botanical__footer">
+        <nav className="botanical__ui" aria-label="Selector de flores">
+          {FLOWERS.map((f) => (
+            <button
+              key={f.key}
+              ref={(el) => {
+                pillRefs.current[f.key] = el;
+              }}
+              type="button"
+              className={`botanical__pill${active === f.key ? ' is-active' : ''}`}
+              aria-pressed={active === f.key}
+              onClick={() => transitionTo(f.key)}
+            >
+              {f.name}
+            </button>
+          ))}
+        </nav>
+        <p className="botanical__credit">
+          Desarrollado por <span className="botanical__brand">Softvana S.A. de C.V.</span>
+        </p>
+      </footer>
     </div>
   );
 }
