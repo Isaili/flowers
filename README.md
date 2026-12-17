@@ -223,7 +223,7 @@ Prueba el perfil más ligero agregando `?calidad=baja` a la dirección.
 
 ## 🙏 Créditos
 
-Basado en [cloneyou/ulip-point-lines](https://github.com/cloneyou/ulip-point-lines).
+
 
 Hecho con 💖, matemáticas y muchos puntos.
 
